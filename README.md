@@ -6,7 +6,7 @@
   <img src="assets/header-dark.svg" width="100%" alt="Editor de código digitando o perfil de Daniel Corrêa Fernandes, Desenvolvedor Front-end, enquanto um preview ao lado monta o cartão com nome, stack React, Next.js e Angular, formação e status aberto a oportunidades" />
 </picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/daniel-correa-fernandes)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-correa-fernandes/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danicfernandes8@gmail.com)
 
 </div>
