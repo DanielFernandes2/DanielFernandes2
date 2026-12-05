@@ -80,9 +80,9 @@ Também trabalho com modelagem **UML** e metodologias ágeis (**Trello**, **Azur
 | ⚡ **Otimização de energia** — parceria **EDP**    | Solução para monitorar e otimizar o consumo de energia                                                                          | Arduino, C++     |
 | 🛒 **Supermercado acessível** — parceria **Bosch** | Sistema que auxilia pessoas com deficiência visual a se orientarem no supermercado. **Classificado para o evento NEXT da FIAP** | ESP32, RFID, C++ |
 
+| 💸 **Divisão de despesas em grupo** — app no estilo Splitwise para dividir contas entre amigos | (https://racha-wine.vercel.app/)
 ### 🚧 Em construção
 
-- 💸 **Divisão de despesas em grupo** — app no estilo Splitwise para dividir contas entre amigos
 - 📄 **Assistente para documentos (RAG)** — responde perguntas sobre o conteúdo de PDFs usando IA
 - 📈 **Comparador de investimentos conservadores** — TCC do MBA, compara aplicações pela data em que o dinheiro será usado
 
